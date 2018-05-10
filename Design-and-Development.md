@@ -1,3 +1,4 @@
+# Game Concept
 
 <i>Think fast, think PINBALL!</i>
 
@@ -10,6 +11,9 @@ Randomness has progressively become a phenomenon intentionally manufactured by d
 Mapping transparency is highly regarded as a critical element in design in order to create ease of use and understanding for the user (Fels, Gadd and Mulder, 2002). On the contrary, implementing a sense of ambiguity, through inexact or indistinct mappings can be considered an opportunity to enhance mystery and broaden the possibilities of the users experience (Beaver, Benford and Gaver, 2003). The absence of typical parameter labelling in ModBounce encourages the user to relieve themselves of habitual choices and possibly achieve a different result by chance rather than taking a calculated approach. 
 
 
+# Modularity and Customisation
+
+Although sound is currently generated through Supercollider via Open Sound Control (OSC), there are many possibilities for changing the sound source as well as remapping the parameters to personal preference. SynthDefs and buffer sounds within Supercollider are also easily modified by simply changing the synths and audio files in the _buffer_ folder. In this respect, ModBounce itself should be considered a GUI controller which can easily be used with any audio programming environment using OSC. 
 
 ***
 
