@@ -11,7 +11,10 @@ Mapping transparency is highly regarded as a critical element in design in order
 
 
 
-References
+***
+
+
+**References**
 
 Blackwell, A. (2006) The reification of metaphor as a design tool. ACM Transactions on Computer-Human Interaction, 13(4), pp. 490-530.
 
