@@ -11,7 +11,7 @@ The _flashing rainbow coloured balls_ are your _"Chaos"_ balls which exist to ca
 
 _UP, DOWN, LEFT, RIGHT_ arrow keys control the players ball.
 
-Hold _TAB_ to view the mixer screen, faders can be dragged up and down using the mouse
+Hold _SPACEBAR_ to view the mixer screen, faders can be dragged up and down using the mouse
 
 ***
 
