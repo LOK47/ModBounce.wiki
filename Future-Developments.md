@@ -1,0 +1,6 @@
+ModBounce is still in its very early stages of development and has room for much improvement. Additional task specific screens i.e. Synthesis, sampling/looping, effects (delay designing for instance would be very cool with bouncing balls to keep timing!) would allow much more creative freedom and choice for the user to elaborate on sound design. In terms of usability, the game still lacks certain elements which would help to better execute the concept and increase intuitive gameplay whilst maintaining a sense of randomness.
+
+The screen is fairly small and cluttered meaning that the parameters are very close to the sound pads and often cause the ball to rebound into the pads unintentionally. The parameter knobs can also be frustrating to control using the ball so revisiting their shape or implementing magnetic attraction could improve usability. 
+
+Processing has proved to be a powerful enough platform to handle the graphic requirements of ModBounce, however there are some minor bug fixes to be made regarding the game physics. The balls still tunnel through boundaries and fly off the screen when movement becomes to fast/erratic. It would also be useful to be able to load sample directly into the sound pads via processing. 
+
