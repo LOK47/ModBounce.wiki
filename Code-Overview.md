@@ -8,16 +8,16 @@
 * User controls and corresponding logic (keyPressed, keyReleased, mousePressed)
 
 
-_All object classes_, including the game boundaries, contain their box2D physics properties (body, fixture, joints) as well as the function for their graphical display. 
+**_All object classes_**, including the game boundaries, contain their box2D physics properties (body, fixture, joints) as well as the function for their graphical display. 
 
 **Parameter wheels and propellers are each made of three separate classes;**
 * Rectangle class
 * Anchor (circle) class
 * Revolute Joint class - to stick them together!
 
-_CollisionEventListening_ handles all collision responses between the player ball and sound pads so that the pads toggle ON (orange) and OFF (transparent) when hit by the ball. 
+**_CollisionEventListening_** handles all collision responses between the player ball and sound pads so that the pads toggle ON (orange) and OFF (transparent) when hit by the ball. 
 
-_ParameterMapping_ contains all OSC messages to Supercollider. 
+**_ParameterMapping_** contains all OSC messages to Supercollider. 
 
 
 ### Game Physics
