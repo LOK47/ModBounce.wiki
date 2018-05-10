@@ -1,6 +1,6 @@
 ## Processing
 
-**The main sketch contains**
+**The main sketch contains;**
 
 * Library imports, global variables, array lists
 * Initial setup() - which only runs once
@@ -10,7 +10,7 @@
 
 _All object classes_, including the game boundaries, contain their box2D physics properties (body, fixture, joints) as well as the function for their graphical display. 
 
-**Parameter wheels and propellers are each made of three separate classes **
+**Parameter wheels and propellers are each made of three separate classes;**
 * Rectangle class
 * Anchor (circle) class
 * Revolute Joint class - to stick them together!
