@@ -18,4 +18,3 @@ Hold _SPACEBAR_ to view the mixer screen, faders can be dragged up and down usin
 **Soundpads**
 
 Upon starting the game, all sounds are gated. There are 4 sound pads which turn orange when ON (open gate), and transparent when OFF (closed gate). 
-
