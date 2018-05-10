@@ -1,7 +1,7 @@
 
 <i>Think fast, think PINBALL!</i>
 
-The physics of a bouncing ball restricted by boundaries and provoked by obstacles, is erratic, abundant in variation and fitting for initiating a brainstorming approach to sound design, breaking out of habitual creative processes and sparking new ideas. At its core, ModBounce has been designed with the intent to employ randomness and ambiguity as a resource for creativity. 
+The physics of a bouncing ball restricted by boundaries and provoked by obstacles is erratic, abundant in variation and fitting for initiating a brainstorming approach to sound design, breaking out of habitual creative processes and sparking new ideas. At its core, ModBounce has been designed with the intent to employ randomness and ambiguity as a resource for creativity. 
 
 The concept of using gaming elements in non-gaming systems to improve user experience and user engagement is informally called "Gamification" (Deterding et al., 2011). In this instance, gamification was sought through the consideration of the classic Pinball game as a metaphor for a synthesiser. However, for the outputs to be somewhat productive, there would have to be a order to the chaos. For example; rather than the static objects to alter or trigger a sound upon collision, wheels are used to allow the user to make intentional parameter changes to a relative degree. Adopting a metaphorical approach to design can aid in removing complexity and abstractness, whilst enabling an interaction more familiar to the user (Blackwell, 2006). An example of this is _SoundBounce_ (Dahl and Wang, 2010), a gesture controlled mobile game which uses a bouncing ball as a metaphor for sound through the mapping and sonificaton of its movements. 
 
