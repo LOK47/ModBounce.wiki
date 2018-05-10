@@ -1,4 +1,4 @@
-![photo1](ModBounce/Game Screenshots/Screen Shot 2018-05-10 at 14.28.42.png)
+![](https://github.com/LOK47/ModBounce/blob/master/Game%20Screenshots/Screen%20Shot%202018-05-10%20at%2014.28.42.png)
 
 **Balls**
 
