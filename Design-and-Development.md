@@ -1,5 +1,5 @@
 
-<i>THINK FAST, THINK PINBALL!</i>
+<i>Think fast, think PINBALL!</i>
 
 The physics of a bouncing ball restricted by boundaries and provoked by obstacles, is erratic, abundant in variation and fitting for initiating a brainstorming approach to sound design, breaking out of habitual creative processes and sparking new ideas. At its core, ModBounce has been designed with the intent to employ randomness and ambiguity as a resource for creativity. 
 
