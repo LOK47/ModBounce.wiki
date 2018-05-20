@@ -18,7 +18,7 @@ MODBOUNCE was originally designed to be played using the keyboard arrow keys. Ho
 I built the controller using the following diagram
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20MPU6050.png)
 
-Here is a short demo of myself building the controller from scratch 
+Here is a short demo of myself building the controller from scratch; [Controller Building Demo](https://vimeo.com/270977864)
 
 **Connections**
 * VCC to 3.5V
