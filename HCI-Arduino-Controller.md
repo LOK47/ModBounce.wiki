@@ -2,7 +2,7 @@
 
 **Required Hardware**
 
-* Arduino Uno
+* Arduino Uno + USB cable
 * GY521 MPU-6050 Accelerometer/Gyroscope 
 * 5x Male to Male Jumper Cables (different colours help!) 
 * Mini breadboard (If you're not using a breadboard, male to female jumper cables can be used and attached directly to the MPU6050 pins) 
@@ -13,7 +13,8 @@
 * Uses the I2C-bus to communicate with the Arduino
 * Has its own voltage regulator 
 
-I built the controller using the following diagram ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino_GY-521_bb.png)
+I built the controller using the following diagram
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20MPU6050.png)
 
 
 
