@@ -30,3 +30,6 @@ Now we can simplify the code for the purpose of using it with the ModBounce game
 
 Because the controller is only being used to move the ball up/down/right/left in a 2D environment, we only the accelerometer data for 2-axis' - X and Y. The example code reads data for accelerometer, gyroscope and temperature. We can delete all lines of code that we don't need, leaving this;
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20sketch1.png)
+
+If you upload the above code to your arduino and run the serial monitor, you should start receiving the X and Y raw values
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Serial%20Monitor1.png)
