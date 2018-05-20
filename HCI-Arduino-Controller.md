@@ -60,5 +60,6 @@ All the following instructions have already been implemented in the 7MU007 versi
 
 6. Assign new variables (xVal, yVal) for each index of the array which contains the newly converted integers
 
-7. Use new X and Y variables as vector values when applying linearImpulse function to each ball in the game
+7. Use new X and Y variables as vector values when applying linearImpulse function to each ball in the game. As shown below, I have multiplied the x and y value by -1 to add variation to the chaos balls so the move in an opposite direction to the players ball
+
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20control.png)
