@@ -19,7 +19,7 @@ I built the controller using the following diagram
 Once the controller is built, there are a few libraries that need to be downloaded and installed in order to access the raw values. 
 
 1. IC2dev and MPU6050 libraries can be downloaded by clicking on this link [Download Libraries](https://github.com/jrowberg/i2cdevlib/zipball/master)
-
-
-
-[HERE](https://playground.arduino.cc/Main/MPU-6050)
+2. Unzip the .rar file and find the Arduino folder
+3. Copy the I2Cdev and MPU6050 folders into your Arduino library folder, e.g. Users\YourName\Documents\Arduino\libraries (will vary depending on your operating system and folder location) 
+4. There is a short code example which will allow you to read the raw values from your sensor. This can be found 
+[HERE](https://playground.arduino.cc/Main/MPU-6050#short)
