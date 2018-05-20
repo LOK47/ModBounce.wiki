@@ -46,5 +46,5 @@ All the following instructions have already been implemented in the 7MU007 versi
 
 2. Import the serial library into the processing sketch and create a variable at the top of the main sketch 'Serial myPort;'
 
-3. Initialise the Serial variable within the setup function; 
+3. Initialise the Serial variable within the setup function and set the port number to whichever port number your Arduino occupies on your computer, mine is 4; 
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20setup.png)
