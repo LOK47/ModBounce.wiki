@@ -1,4 +1,4 @@
-MODBOUNCE was originally designed to be played using the keyboard arrow keys. However gesture control can be very useful and intuitive particularly in a performance context. Whilst I have only made use of accelerometer data so far, the GY521 MPU6050 allows much more potential for gestural recognition and gesture mapping using its gyroscope data, which can be explored in future development. 
+MODBOUNCE was originally designed to be played using the keyboard arrow keys. However gesture control can be very useful and intuitive particularly in a performance context. Whilst I have only made use of accelerometer data so far, the GY521 MPU6050 allows much more potential for gestural recognition and gesture mapping using its gyroscope data, which can be explored in future development. Please explore the other WIKI pages for further information and insight into the development of MODBOUNCE. 
 
 
 ### Building the Controller
