@@ -24,36 +24,9 @@ Once the controller is built, there are a few libraries that need to be download
 4. There is a short code example on the Arduino Playground website which will allow you to read the raw values from your sensor. This can be found 
 [HERE](https://playground.arduino.cc/Main/MPU-6050#short)
 5. Plug in the Arduino using the usb A to B cable, verify the Arduino sketch and upload to your arduino
-6. Open the serial monitor and make sure the baud rate in the bottom right corner is identical to the rate in your code (you can find this in the setup function within the sketch).
+6. Open the serial monitor and make sure the baud rate in the bottom right corner is identical to the rate in your code, 115200 seems to work well for this project (you can find this in the setup function within the sketch).
  
 Now we can simplify the code for the purpose of using it with the ModBounce game. 
 
 Because the controller is only being used to move the ball up/down/right/left in a 2D environment, we only the accelerometer data for 2-axis' - X and Y. The example code reads data for accelerometer, gyroscope and temperature. We can delete all lines of code that we don't need, leaving this;
-
-` // MPU-6050 Short Example Sketch
-// By Arduino User JohnChi
-// August 17, 2014
-// Public Domain
-#include<Wire.h>
-const int MPU_addr=0x68;  // I2C address of the MPU-6050
-int16_t AcX,AcY,AcZ,Tmp,GyX,GyY,GyZ;
-void setup(){
-  Wire.begin();
-  Wire.beginTransmission(MPU_addr);
-  Wire.write(0x6B);  // PWR_MGMT_1 register
-  Wire.write(0);     // set to zero (wakes up the MPU-6050)
-  Wire.endTransmission(true);
-  Serial.begin(9600);
-}
-void loop(){
-  Wire.beginTransmission(MPU_addr);
-  Wire.write(0x3B);  // starting with register 0x3B (ACCEL_XOUT_H)
-  Wire.endTransmission(false);
-  Wire.requestFrom(MPU_addr,14,true);  // request a total of 14 registers
-  AcX=Wire.read()<<8|Wire.read();  // 0x3B (ACCEL_XOUT_H) & 0x3C (ACCEL_XOUT_L)     
-  AcY=Wire.read()<<8|Wire.read();  // 0x3D (ACCEL_YOUT_H) & 0x3E (ACCEL_YOUT_L)
-
-  Serial.print("AcX = "); Serial.print(AcX);
-  Serial.print(" | AcY = "); Serial.print(AcY);
-  delay(333);
-}`
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20sketch1.png)
