@@ -40,5 +40,5 @@ As you can see the values are quite high and difficult to read, so they must be 
 
 ### Using the Raw Values in Processing
 
-
+1. We will be using the Serial library for processing which can be downloaded here [Serial Library](https://github.com/processing/processing/tree/master/java/libraries/serial)
 
