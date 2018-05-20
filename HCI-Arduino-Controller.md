@@ -38,5 +38,7 @@ As you can see the values are quite high and difficult to read, so they must be 
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20sketch2.png)
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Serial%20Monitor2.png)
 
+### Using the Raw Values in Processing
+
 
 
