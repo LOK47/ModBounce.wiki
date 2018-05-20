@@ -18,7 +18,7 @@ I built the controller using the following diagram
 
 Once the controller is built, there are a few libraries that need to be downloaded and installed in order to access the raw values. 
 
-1. IC2dev and MPU6050 libraries can be downloaded by clicking on this link [https://github.com/jrowberg/i2cdevlib/zipball/master](I2Cdev and MPU6050 Libraries)
+1. IC2dev and MPU6050 libraries can be downloaded by clicking on this link [Download Libraries](https://github.com/jrowberg/i2cdevlib/zipball/master)
 
 
 
