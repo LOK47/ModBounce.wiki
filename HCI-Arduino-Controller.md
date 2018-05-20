@@ -46,9 +46,12 @@ All the following instructions have already been implemented in the 7MU007 versi
 
 2. Import the serial library into the processing sketch and create a variable at the top of the main sketch 'Serial myPort;'
 
-3. Initialise the Serial variable within the setup function and set the port number to whichever port number your Arduino occupies on your computer, mine is 4. To see your list of ports, use this line of code
+3. Initialise the Serial variable within the setup function and set the port number to whichever port number your Arduino occupies on your computer, mine is 4. To see your list of ports, use this line of code;
 
-`// List all the available serial ports:
-printArray(Serial.list());``
+`printArray(Serial.list());`
 
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20setup.png)
+
+4. We can now capture the raw values from the serial monitor into an array, using a function called serialEvent() in which we can use the read method 'readStringUntil', allowing us to tell Processing to read the string only until a new line ('\n')
+
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20serial.png)
