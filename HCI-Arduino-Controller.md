@@ -1,7 +1,7 @@
 ### Building the Controller
 
 **Required Hardware**
-* Arduino Uno + USB cable
+* Arduino Uno + USB A to B cable
 * GY521 MPU-6050 Accelerometer/Gyroscope 
 * 5x Male to Male Jumper Cables (different colours help!) 
 * Mini breadboard (If you're not using a breadboard, male to female jumper cables can be used and attached directly to the MPU6050 pins) 
@@ -21,5 +21,10 @@ Once the controller is built, there are a few libraries that need to be download
 1. IC2dev and MPU6050 libraries can be downloaded by clicking on this link [Download Libraries](https://github.com/jrowberg/i2cdevlib/zipball/master)
 2. Unzip the .rar file and find the Arduino folder
 3. Copy the I2Cdev and MPU6050 folders into your Arduino library folder, e.g. Users\YourName\Documents\Arduino\libraries (will vary depending on your operating system and folder location) 
-4. There is a short code example which will allow you to read the raw values from your sensor. This can be found 
+4. There is a short code example on the Arduino Playground website which will allow you to read the raw values from your sensor. This can be found 
 [HERE](https://playground.arduino.cc/Main/MPU-6050#short)
+5. Plug in the Arduino using the usb A to B cable, verify the Arduino sketch and upload to your arduino
+6. Open the serial monitor and make sure the baud rate in the bottom right corner is identical to the rate in your code (you can find this in the setup function).
+ 
+Now we can simplify the code for the purpose of using it with the ModBounce game. 
+
