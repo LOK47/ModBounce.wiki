@@ -57,3 +57,8 @@ All the following instructions have already been implemented in the 7MU007 versi
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20serial.png)
 
 5. If the value is _not_ null, we create another variable (mpuValue2) to put the trimmed string into. Which must be split (because we need separate X and Y values), converted into integers and put into an array.  
+
+6. Assign new variables (xVal, yVal) for each index of the array which contains the newly converted integers
+
+7. Use new X and Y variables as vector values when applying linearImpulse function to each ball in the game
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20control.png)
