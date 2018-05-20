@@ -3,9 +3,17 @@
 **Required Hardware**
 
 * Arduino Uno
-* GY521 MPU-6050 Accelerometer/Gyro 
+* GY521 MPU-6050 Accelerometer/Gyroscope 
 * 5x Male to Male Jumper Cables (different colours help!) 
 * Mini breadboard (If you're not using a breadboard, male to female jumper cables can be used and attached directly to the MPU6050 pins) 
+
+**A few things about the MPU6050**
+* The MPU-6050 contains an accelerometer and gyroscope in a single chip
+* Captures all 3-axis (x, y, z)channel simultaneously 
+* Uses the I2C-bus to communicate with the Arduino
+* Has its own voltage regulator 
+
+
 
 
 
