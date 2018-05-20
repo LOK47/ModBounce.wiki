@@ -1,3 +1,6 @@
+MODBOUNCE was originally designed to be played using the keyboard arrow keys. However gesture control can be very useful and intuitive particularly in a performance context. Whilst I have only made use of accelerometer data so far, the GY521 MPU6050 allows much more potential for gestural recognition and gesture mapping using its gyroscope data, which can be explored in future development. 
+
+
 ### Building the Controller
 
 **Required Hardware**
@@ -14,6 +17,16 @@
 
 I built the controller using the following diagram
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20MPU6050.png)
+
+Here is a short demo of myself building the controller from scratch 
+
+**Connections**
+* VCC to 3.5V
+* GND to GND (ground to ground)
+* SCL to A5 (analog pin 5)
+* SDA to A4 (analog pin 4)
+* INT to Digital pin 2
+
 
 ### Getting the Raw Values
 Once the controller is built, there are a few libraries that need to be downloaded and installed in order to access the raw values. 
