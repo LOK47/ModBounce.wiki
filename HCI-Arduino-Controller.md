@@ -33,3 +33,7 @@ Because the controller is only being used to move the ball up/down/right/left in
 
 If you upload the above code to your arduino and run the serial monitor, you should start receiving the X and Y raw values
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Serial%20Monitor1.png)
+
+As you can see the values are quite high and difficult to read, so they must be mapped to a smaller range (after much experimenting, -2 to 2 works best for the ball speed) and reformatted so that we only have numbers displaying in the serial monitor, on a new line for each reading, to make the values easier to use in processing. 
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Arduino%20sketch2.png)
+
