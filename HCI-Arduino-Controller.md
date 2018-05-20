@@ -40,5 +40,11 @@ As you can see the values are quite high and difficult to read, so they must be 
 
 ### Using the Raw Values in Processing
 
-1. We will be using the Serial library for processing which can be downloaded here [Serial Library](https://github.com/processing/processing/tree/master/java/libraries/serial)
+All the following instructions have already been implemented in the 7MU007 version of MODBOUNCE, however I will walkthrough the implementation step-by-step;
 
+1. We will be using the Serial library for processing which should come with processing but can be downloaded here [Serial Library](https://github.com/processing/processing/tree/master/java/libraries/serial). 
+
+2. Import the serial library into the processing sketch and create a variable at the top of the main sketch 'Serial myPort;'
+
+3. Initialise the Serial variable within the setup function; 
+![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20setup.png)
