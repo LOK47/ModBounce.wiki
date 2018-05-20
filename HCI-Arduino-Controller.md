@@ -55,3 +55,5 @@ All the following instructions have already been implemented in the 7MU007 versi
 4. We can now capture the raw values from the serial monitor into an array, using a function called serialEvent() in which we can use the read method 'readStringUntil', allowing us to tell Processing to read the string only until a new line ('\n')
 
 ![](https://github.com/LOK47/ModBounce/blob/master/Documentation%20Images/Processing%20serial.png)
+
+5. If the value is _not_ null, we create another variable (mpuValue2) to put the trimmed string into. Which must be split (because we need separate X and Y values), converted into integers and put into an array.  
